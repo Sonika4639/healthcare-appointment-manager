@@ -25,7 +25,7 @@ function Navbar() {
   return (
     <header className="navbar">
       <Link className="brand" to="/">
-        🏥 Clinic Manager
+        Clinic Manager
       </Link>
       <nav>
         {!user && (
